@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaushal Classes | Premium Online Courses</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Kaushal Classes</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Master Your Skills Today</h1>
+            <p>Learn Web Development, Data Structures, and more from industry experts.</p>
+            <a href="#courses" class="cta-button">Browse Courses</a>
+        </div>
+    </section>
+
+    <section id="courses" class="courses-section">
+        <h2>Our Top Courses</h2>
+        <div class="course-grid">
+            
+            <div class="course-card">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=500" alt="Web Development">
+                <h3>Full-Stack Web Development</h3>
+                <p>Master HTML, CSS, JavaScript, and PHP to build dynamic websites.</p>
+                <div class="price">₹2,499</div>
+                <button class="buy-btn" onclick="initiatePayment(2499, 'Full-Stack Web Development')">Buy Now</button>
+            </div>
+
+            <div class="course-card">
+                <img src="https://images.unsplash.com/photo-1516116216624-53e697fedbea?w=500" alt="Data Structures">
+                <h3>Data Structures & Algorithms</h3>
+                <p>Ace your coding interviews with deep insights into DSA.</p>
+                <div class="price">₹1,999</div>
+                <button class="buy-btn" onclick="initiatePayment(1999, 'Data Structures & Algorithms')">Buy Now</button>
+            </div>
+
+            <div class="course-card">
+                <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=500" alt="Video Editing">
+                <h3>Professional Video Editing</h3>
+                <p>Learn to edit high-quality videos for YouTube and social media.</p>
+                <div class="price">₹1,499</div>
+                <button class="buy-btn" onclick="initiatePayment(1499, 'Professional Video Editing')">Buy Now</button>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Kaushal Classes. All rights reserved.</p>
+    </footer>
+
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
